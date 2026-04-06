@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/Core/">
+    <Project Path="AppSimplicity.Infrastructure/AppSimplicity.Infrastructure.csproj" />
+  </Folder>
+</Solution>
